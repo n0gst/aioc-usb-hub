@@ -1,4 +1,0 @@
-(sym_lib_table
-  (lib (name "aioc")(type "KiCad")(uri "${KIPRJMOD}/lib/aioc.kicad_sym")(options "")(descr "AIOC project symbols"))
-  (lib (name "combined")(type "KiCad")(uri "${KIPRJMOD}/lib/combined.kicad_sym")(options "")(descr "CH334F, CP2102"))
-)
