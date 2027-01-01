@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "AIOC")(type "KiCad")(uri "${KIPRJMOD}/lib/aioc.pretty")(options "")(descr "AIOC footprints"))
+  (lib (name "Combined")(type "KiCad")(uri "${KIPRJMOD}/lib/combined.pretty")(options "")(descr "Labeled solder pad footprints"))
+)
